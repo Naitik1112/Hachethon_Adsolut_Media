@@ -3,7 +3,7 @@
 
 ## ⚙️ Environment Variables
 
-Both **client** and **server** may use a `.env` file. Below is the configuration for your development setup.
+**server** may use a `.env` file. Below is the configuration for your development setup.
 
 ### Server `.env`
 
