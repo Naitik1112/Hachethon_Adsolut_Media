@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Booking Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Travel Booking Platform</h1>
+  </header>
+
+  <main>
+    <!-- Auth Forms -->
+    <section id="auth-section">
+      <h2>Login / Signup</h2>
+      <div id="auth-forms">
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button id="login-btn">Login</button>
+        <button id="signup-btn">Signup</button>
+      </div>
+    </section>
+
+    <!-- Admin Add Trip -->
+    <section id="admin-section" style="display:none;">
+      <h2>Admin: Add Trip</h2>
+      <input type="text" id="trip-name" placeholder="Trip Name">
+      <input type="number" id="trip-price" placeholder="Price">
+      <button id="add-trip-btn">Add Trip</button>
+    </section>
+
+    <!-- User Trips -->
+    <section id="trips-section" style="display:none;">
+      <h2>All Trips</h2>
+      <div id="trip-list"></div>
+    </section>
+
+    <!-- User Bookings -->
+    <section id="bookings-section" style="display:none;">
+      <h2>My Bookings</h2>
+      <div id="booking-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
